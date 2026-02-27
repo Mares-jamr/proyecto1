@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto1 - Gestión de Proyectos</title>
+
+    <!-- Separación de responsabilidades (HTML / CSS) -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Estructura semántica de la aplicación -->
+    <header>
+        <h1>Sistema de Gestión de Proyectos</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Proyectos</a></li>
+                <li><a href="#">Tareas</a></li>
+                <li><a href="#">Usuarios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Maquetación de vistas principales -->
+    <main>
+
+        <!-- Sección de proyectos -->
+        <section id="proyectos">
+            <h2>Proyectos</h2>
+
+            <!-- Formulario para creación de proyectos -->
+            <form id="form-proyecto">
+                <label for="nombreProyecto">Nombre del proyecto</label>
+                <input type="text" id="nombreProyecto" required>
+
+                <label for="descripcionProyecto">Descripción</label>
+                <textarea id="descripcionProyecto" required></textarea>
+
+                <button type="submit">Crear proyecto</button>
+            </form>
+
+            <!-- Lista para mostrar proyectos creados -->
+            <ul id="lista-proyectos">
+                <!-- Los proyectos se agregarán dinámicamente -->
+            </ul>
+        </section>
+
+        <!-- Sección de tareas -->
+        <section id="tareas">
+            <h2>Tareas</h2>
+            <p>
+                Esta sección mostrará las tareas asociadas a un proyecto seleccionado.
+                En esta fase, se presenta como simulación del sistema.
+            </p>
+        </section>
+
+        <!-- Sección de usuarios -->
+        <section id="usuarios">
+            <h2>Usuarios</h2>
+            <p>
+                Esta sección representa a los miembros del equipo de desarrollo asignados
+                a los proyectos.
+            </p>
+        </section>
+
+    </main>
+
+    <!--  Preparación para funcionalidades dinámicas -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
