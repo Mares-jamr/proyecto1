@@ -9,65 +9,75 @@
 </head>
 <body>
 
-    <!-- Estructura semántica de la aplicación -->
-    <header>
-        <h1>Sistema de Gestión de Proyectos</h1>
-        <nav>
-            <ul>
-                <li><a href="#">Inicio</a></li>
-                <li><a href="#">Proyectos</a></li>
-                <li><a href="#">Tareas</a></li>
-                <li><a href="#">Usuarios</a></li>
-            </ul>
-        </nav>
-    </header>
+<header>
+    <h1>Sistema de Gestión de Proyectos</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Proyectos</a></li>
+            <li><a href="#">Tareas</a></li>
+            <li><a href="#">Usuarios</a></li>
+        </ul>
+    </nav>
+</header>
 
-    <!-- Maquetación de vistas principales -->
-    <main>
+<main>
 
-        <!-- Sección de proyectos -->
-        <section id="proyectos">
-            <h2>Proyectos</h2>
+    <!-- Sección de proyectos -->
+    <section id="proyectos">
+        <h2>Proyectos</h2>
 
-            <!-- Formulario para creación de proyectos -->
-            <form id="form-proyecto">
-                <label for="nombreProyecto">Nombre del proyecto</label>
-                <input type="text" id="nombreProyecto" required>
+        <form id="form-proyecto">
 
-                <label for="descripcionProyecto">Descripción</label>
-                <textarea id="descripcionProyecto" required></textarea>
+            <label for="nombreProyecto">Nombre del proyecto</label>
+            <input type="text" id="nombreProyecto" required>
 
-                <button type="submit">Crear proyecto</button>
-            </form>
+            <label for="descripcionProyecto">Descripción</label>
+            <textarea id="descripcionProyecto" required></textarea>
 
-            <!-- Lista para mostrar proyectos creados -->
-            <ul id="lista-proyectos">
-                <!-- Los proyectos se agregarán dinámicamente -->
-            </ul>
-        </section>
+            <button type="submit">Crear proyecto</button>
 
-        <!-- Sección de tareas -->
-        <section id="tareas">
-            <h2>Tareas</h2>
-            <p>
-                Esta sección mostrará las tareas asociadas a un proyecto seleccionado.
-                En esta fase, se presenta como simulación del sistema.
-            </p>
-        </section>
+        </form>
 
-        <!-- Sección de usuarios -->
-        <section id="usuarios">
-            <h2>Usuarios</h2>
-            <p>
-                Esta sección representa a los miembros del equipo de desarrollo asignados
-                a los proyectos.
-            </p>
-        </section>
+        <ul id="lista-proyectos"></ul>
 
-    </main>
+    </section>
 
-    <!--  Preparación para funcionalidades dinámicas -->
-    <script src="js/main.js"></script>
+    <!-- Sección de tareas -->
+    <section id="tareas">
+        <h2>Tareas</h2>
+        <p>
+            Esta sección mostrará las tareas asociadas a un proyecto seleccionado.
+            En esta fase, se presenta como simulación del sistema.
+        </p>
+    </section>
+
+    <!-- Sección de usuarios -->
+    <section id="usuarios">
+        <h2>Usuarios</h2>
+        <p>
+            Esta sección representa a los miembros del equipo de desarrollo asignados
+            a los proyectos.
+        </p>
+    </section>
+
+    <!-- Chat en tiempo real -->
+    <section id="chat">
+        <h2>Chat en tiempo real</h2>
+
+        <input type="text" id="mensajeInput" placeholder="Escribe un mensaje">
+        <button onclick="enviarMensaje()">Enviar</button>
+
+        <ul id="listaMensajes"></ul>
+    </section>
+
+</main>
+
+<!-- IMPORTANTE: primero socket.io -->
+<script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+
+<!-- luego tu javascript -->
+<script src="js/main.js"></script>
 
 </body>
 </html>
